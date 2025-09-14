@@ -1,0 +1,14 @@
+[
+  {
+    "id":"t_001",
+    "recipeId":"rec_classic",
+    "beforeImageUrl":"/img/before-shirt.png",
+    "afterImageUrl":"/img/after-shirt.png",
+    "rating":4,
+    "waterHardness":"moderate",
+    "stainType":"cooking oil",
+    "notes":"Good on cotton; rinse twice",
+    "testedAt":"2025-09-12T08:30:00Z"
+  }
+]
+

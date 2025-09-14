@@ -1,0 +1,7 @@
+[
+  {"id":"ing_sls","name":"Sodium Lauryl Sulfate","category":"surfactant","purpose":"Primary surfactant","suppliers":["Sulfo Rwanda","Importer A"]},
+  {"id":"ing_sles","name":"Sodium Laureth Sulfate","category":"surfactant","purpose":"Gentler surfactant"},
+  {"id":"ing_soda","name":"Sodium Carbonate (Washing Soda)","category":"builder","purpose":"Water softener"},
+  {"id":"ing_lav","name":"Lavender Oil","category":"fragrance","purpose":"Fragrance"}
+]
+

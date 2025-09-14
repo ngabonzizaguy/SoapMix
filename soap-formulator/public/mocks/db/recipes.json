@@ -1,0 +1,15 @@
+[
+  {
+    "id":"rec_classic",
+    "name":"Classic Liquid Hand-Wash",
+    "items":[
+      {"ingredientId":"ing_sls","percentage":20},
+      {"ingredientId":"ing_soda","percentage":5},
+      {"ingredientId":"ing_lav","percentage":1}
+    ],
+    "estimatedCost": 2.45,
+    "notes":"Baseline liquid formulation",
+    "createdAt":"2025-09-10T12:00:00Z"
+  }
+]
+
