@@ -1,14 +1,13 @@
 import { useEffect } from 'react'
-import { useDispatch, useSelector } from 'react-redux'
+import { useAppDispatch, useAppSelector } from '@/hooks'
 import { Link } from 'react-router-dom'
 import { fetchTests } from '../slice'
 import type { RootState } from '@/app/store'
 
 export default function TestsList() {
-  const dispatch = useDispatch()
-  const { items, loading } = useSelector((s: RootState) => s.tests)
+  const dispatch = useAppDispatch()
+  const { items, loading } = useAppSelector((s: RootState) => s.tests)
   useEffect(() => {
-    // @ts-ignore
     dispatch(fetchTests())
   }, [dispatch])
   if (loading) return <div>Loading...</div>

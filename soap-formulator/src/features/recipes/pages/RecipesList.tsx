@@ -1,14 +1,13 @@
 import { useEffect } from 'react'
-import { useDispatch, useSelector } from 'react-redux'
+import { useAppDispatch, useAppSelector } from '@/hooks'
 import { Link } from 'react-router-dom'
 import { fetchRecipes } from '../slice'
 import type { RootState } from '@/app/store'
 
 export default function RecipesList() {
-  const dispatch = useDispatch()
-  const { items, loading } = useSelector((s: RootState) => s.recipes)
+  const dispatch = useAppDispatch()
+  const { items, loading } = useAppSelector((s: RootState) => s.recipes)
   useEffect(() => {
-    // @ts-ignore
     dispatch(fetchRecipes())
   }, [dispatch])
 

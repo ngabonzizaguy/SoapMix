@@ -1,14 +1,13 @@
 import { useEffect, useMemo, useState } from 'react'
-import { useDispatch, useSelector } from 'react-redux'
+import { useAppDispatch, useAppSelector } from '@/hooks'
 import { fetchIngredients } from '../slice'
 import type { RootState } from '@/app/store'
 
 export default function Library() {
-  const dispatch = useDispatch()
-  const { items, loading } = useSelector((s: RootState) => s.library)
+  const dispatch = useAppDispatch()
+  const { items, loading } = useAppSelector((s: RootState) => s.library)
   const [tab, setTab] = useState<'surfactant' | 'builder' | 'enzyme' | 'fragrance'>('surfactant')
   useEffect(() => {
-    // @ts-ignore
     dispatch(fetchIngredients())
   }, [dispatch])
   const filtered = useMemo(() => items.filter((i) => i.category === tab), [items, tab])

@@ -1,9 +1,9 @@
-import { useDispatch, useSelector } from 'react-redux'
+import { useAppDispatch, useAppSelector } from '@/hooks'
 import type { RootState } from '@/app/store'
 
 export default function Settings() {
-  const profile = useSelector((s: RootState) => s.user.profile)
-  const dispatch = useDispatch()
+  const profile = useAppSelector((s: RootState) => s.user.profile)
+  const dispatch = useAppDispatch()
   return (
     <div className="space-y-3">
       <h1 className="text-xl font-semibold">Settings</h1>
